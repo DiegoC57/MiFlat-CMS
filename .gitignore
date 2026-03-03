@@ -1,0 +1,19 @@
+# Dependencias (lo más importante)
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+
+# Backend específico
+# Descomenta las siguientes líneas si NO quieres que se suban tus noticias de prueba
+# backend/data/*.json
+# backend/uploads/*
+
+# Editor
+.vscode/
+.idea/
+.DS_Store
