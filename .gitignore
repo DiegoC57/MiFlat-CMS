@@ -10,8 +10,8 @@ yarn-debug.log*
 
 # Backend específico
 # Descomenta las siguientes líneas si NO quieres que se suban tus noticias de prueba
-# backend/data/*.json
-# backend/uploads/*
+backend/data/*.json
+backend/uploads/*
 
 # Editor
 .vscode/

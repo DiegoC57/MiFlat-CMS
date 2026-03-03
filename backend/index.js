@@ -17,11 +17,11 @@ const PORT = 5000;
 const JWT_SECRET = process.env.JWT_SECRET || 'fla_cms_secret_key_dev';
 const NOTICIAS_FILE = path.join(__dirname, 'data', 'noticias.json');
 
-// ─ Administrador unico(contrasena hasheada con bcrypt)
-// Hash generado de: "admin123"   →  cámbiala antes de producción
+// Administrador unico — hash generado en tiempo de arranque
+// Para cambiar la contraseña, modifica 'admin123' y reinicia el servidor.
 const ADMIN = {
     username: 'admin',
-    passwordHash: '$2a$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lh6m'
+    passwordHash: bcrypt.hashSync('admin123', 10)
 };
 
 // Multer: configuración de almacenamiento 

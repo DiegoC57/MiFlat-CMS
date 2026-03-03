@@ -1,1 +1,33 @@
-[]
+[
+  {
+    "id": 1,
+    "plantilla": "texto",
+    "titulo": "HORARIOS FCyT – GESTIÓN I/2026",
+    "contenido": "En la siguiente página puedes ver los horarios actualizados de todas las carreras:\r\n\r\nhttps://sagaa.fcyt.umss.edu.bo/horarios",
+    "fecha": "2026-03-03T15:43:46.567Z"
+  },
+  {
+    "id": 2,
+    "plantilla": "imagen-texto",
+    "titulo": "SEGUNDA FASE DE INSCRIPCIÓN FCyT 1-2026",
+    "contenido": "",
+    "fecha": "2026-03-03T15:44:25.841Z",
+    "imagenURL": "/uploads/1772552665835-84729091.jpg"
+  },
+  {
+    "id": 3,
+    "plantilla": "pdf",
+    "titulo": "INSCRIPCIONES ESPECIALES FCyT 1-2026",
+    "contenido": "",
+    "fecha": "2026-03-03T15:45:02.679Z",
+    "archivoPDF": "/uploads/1772552702640-209093754.pdf"
+  },
+  {
+    "id": 4,
+    "plantilla": "imagen-texto",
+    "titulo": "CRONOGRA PRIMERA OPCIÓN EXAMEN DE MESA DEPARTAMENTO DE MECANICA FCyT 1-2026",
+    "contenido": "",
+    "fecha": "2026-03-03T15:48:05.730Z",
+    "imagenURL": "/uploads/1772552885728-958050350.jpg"
+  }
+]
